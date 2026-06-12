@@ -49,7 +49,9 @@ const USE_CASES = [
       { icon: '🕌', name: 'TH (Tabung Haji)' },
       { icon: '🏦', name: 'KWSP' }
     ],
-    mainPrinciple: 'MyAnak memudahkan proses urusan kelahiran anak. Keputusan rasmi, rekod sah dan mandat operasi kekal di tangan agensi berwibawa masing-masing.'
+    mainPrinciple: 'MyAnak memudahkan proses urusan kelahiran anak. Keputusan rasmi, rekod sah dan mandat operasi kekal di tangan agensi berwibawa masing-masing.',
+    theme: { primary: '#e11d48', accent: '#f43f5e', light: '#fff1f2', border: '#fecdd3', dark: '#be123c' },
+    infographic: 'assets/infographics/myanak.png'
   },
   {
     id: 'mymobility',
@@ -103,7 +105,9 @@ const USE_CASES = [
       { icon: '💳', name: 'Bank / e-Wallet Komersial' },
       { icon: '🏦', name: 'Platform Pembayaran / Dompet Digital Rasmi Kerajaan' }
     ],
-    mainPrinciple: 'MyMobility menyatukan maklumat mobiliti awam. Operasi rasmi dan mandat pengendalian kekal di bawah pihak berkuasa dan operator masing-masing.'
+    mainPrinciple: 'MyMobility menyatukan maklumat mobiliti awam. Operasi rasmi dan mandat pengendalian kekal di bawah pihak berkuasa dan operator masing-masing.',
+    theme: { primary: '#2563eb', accent: '#0891b2', light: '#eff6ff', border: '#bfdbfe', dark: '#1d4ed8' },
+    infographic: 'assets/infographics/mymobility.png'
   },
   {
     id: 'mynotifikasi',
@@ -155,7 +159,9 @@ const USE_CASES = [
       { icon: '🏙️', name: 'PBT / GLC' },
       { icon: '💳', name: 'Sistem ePembayaran Kerajaan' }
     ],
-    mainPrinciple: 'MyNotifikasi memudahkan penghantaran maklumat. Data rasmi dan mandat agensi kekal di tangan sumber berwibawa masing-masing.'
+    mainPrinciple: 'MyNotifikasi memudahkan penghantaran maklumat. Data rasmi dan mandat agensi kekal di tangan sumber berwibawa masing-masing.',
+    theme: { primary: '#7c3aed', accent: '#a78bfa', light: '#f5f3ff', border: '#ddd6fe', dark: '#6d28d9' },
+    infographic: 'assets/infographics/mynotifikasi.png'
   },
   {
     id: 'mycommunity',
@@ -210,7 +216,9 @@ const USE_CASES = [
       { icon: '🌐', name: 'data.gov.my' },
       { icon: '📍', name: 'JAPEN / Rakan Peta' }
     ],
-    mainPrinciple: 'MyCommunity memudahkan kolaborasi whole-of-society. Keputusan bantuan rasmi dan mandat agensi kekal di tangan pihak berwibawa.'
+    mainPrinciple: 'MyCommunity memudahkan kolaborasi whole-of-society. Keputusan bantuan rasmi dan mandat agensi kekal di tangan pihak berwibawa.',
+    theme: { primary: '#059669', accent: '#10b981', light: '#ecfdf5', border: '#a7f3d0', dark: '#047857' },
+    infographic: 'assets/infographics/mycommunity.png'
   },
   {
     id: 'smartagro',
@@ -266,6 +274,8 @@ const USE_CASES = [
       { icon: '📍', name: 'Agensi Negeri / Daerah' },
       { icon: '⚙️', name: 'Rakan Teknologi' }
     ],
-    mainPrinciple: 'Smart Agro menyediakan akses maklumat dan cadangan. Data rasmi dan mandat agensi teknikal kekal di tangan sumber berwibawa masing-masing.'
+    mainPrinciple: 'Smart Agro menyediakan akses maklumat dan cadangan. Data rasmi dan mandat agensi teknikal kekal di tangan sumber berwibawa masing-masing.',
+    theme: { primary: '#65a30d', accent: '#84cc16', light: '#f7fee7', border: '#d9f99d', dark: '#4d7c0f' },
+    infographic: 'assets/infographics/smartagro.png'
   }
 ];

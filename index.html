@@ -2,15 +2,24 @@
 <html lang="ms">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Portal Use Case GovTech Malaysia — lima inisiatif digital kerajaan: MyAnak, MyMobility, MyNotifikasi, MyCommunity, Smart Agro.">
+  <meta name="theme-color" content="#2563eb">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GovTech UC">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/icon-192.png">
+  <link rel="apple-touch-icon" href="assets/icons/icon-192.png">
   <title>Use Case GovTech Malaysia</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&display=swap"></noscript>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Navigation -->
   <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="#" class="logo" data-nav="home">
@@ -20,147 +29,158 @@
         <span class="logo-text">GovTech<span class="logo-accent">Malaysia</span></span>
       </a>
       <nav class="main-nav" id="mainNav">
-        <a href="#" data-nav="home">Utama</a>
-        <a href="#initiatives">Inisiatif</a>
-        <a href="#framework">Kerangka</a>
-        <a href="#agencies">Agensi</a>
+        <a href="#" data-nav="home" data-i18n="nav.home">Utama</a>
+        <a href="#initiatives" data-i18n="nav.initiatives">Inisiatif</a>
+        <a href="#framework" data-i18n="nav.framework">Kerangka</a>
+        <a href="#business" data-i18n="nav.business">Manfaat</a>
+        <a href="#agencies" data-i18n="nav.agencies">Agensi</a>
       </nav>
-      <a href="#initiatives" class="btn btn-primary btn-sm header-cta">Terokai Portal</a>
-      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="ms" aria-pressed="true">BM</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#initiatives" class="btn btn-primary btn-sm header-cta" data-i18n="nav.explore">Terokai Portal</a>
+      </div>
+      <button class="nav-toggle" id="navToggle" data-i18n-aria="nav.menu" aria-label="Menu" aria-expanded="false">
         <span></span><span></span><span></span>
       </button>
     </div>
   </header>
 
-  <!-- Hero -->
   <section class="hero" id="home">
     <div class="hero-bg"></div>
     <div class="container hero-content">
-      <span class="hero-badge">Portal Use Case Digital Kerajaan</span>
+      <span class="hero-badge" data-i18n="hero.badge">Portal Use Case Digital Kerajaan</span>
       <h1 class="hero-title">
         Use Case<br><span class="gradient-text">GovTech Malaysia</span>
       </h1>
-      <p class="hero-desc">
+      <p class="hero-desc" data-i18n="hero.desc">
         Lima inisiatif digital berpaksikan rakyat untuk perkhidmatan kerajaan yang lebih bersepadu,
         proaktif dan cekap. Setiap use case memudahkan akses maklumat sambil mengekalkan mandat agensi rasmi.
       </p>
       <div class="hero-stats">
-        <div class="stat stat-c1"><strong>5</strong><span>Inisiatif Utama</span></div>
-        <div class="stat stat-c2"><strong>30+</strong><span>Agensi Terlibat</span></div>
-        <div class="stat stat-c3"><strong>6</strong><span>Aliran Perkhidmatan</span></div>
+        <div class="stat stat-c1"><strong>5</strong><span data-i18n="hero.stat1">Inisiatif Utama</span></div>
+        <div class="stat stat-c2"><strong>30+</strong><span data-i18n="hero.stat2">Agensi Terlibat</span></div>
+        <div class="stat stat-c3"><strong>6</strong><span data-i18n="hero.stat3">Aliran Perkhidmatan</span></div>
       </div>
       <div class="hero-actions">
-        <a href="#initiatives" class="btn btn-primary">Terokai Inisiatif</a>
-        <a href="#framework" class="btn btn-outline">Lihat Kerangka</a>
+        <a href="#initiatives" class="btn btn-primary" data-i18n="hero.cta1">Terokai Inisiatif</a>
+        <a href="#framework" class="btn btn-outline" data-i18n="hero.cta2">Lihat Kerangka</a>
       </div>
     </div>
   </section>
 
-  <!-- Trust Marquee -->
   <div class="marquee-bar">
-    <div class="marquee-track">
-      <span>Berpaksikan Rakyat</span><span class="dot">◆</span>
-      <span>Prinsip Once-Only</span><span class="dot">◆</span>
-      <span>Perkongsian Data Terkawal</span><span class="dot">◆</span>
-      <span>Pelaksanaan Berfasa</span><span class="dot">◆</span>
-      <span>Menghormati Mandat Agensi</span><span class="dot">◆</span>
-      <span>Berpaksikan Rakyat</span><span class="dot">◆</span>
-      <span>Prinsip Once-Only</span><span class="dot">◆</span>
-      <span>Perkongsian Data Terkawal</span><span class="dot">◆</span>
-      <span>Pelaksanaan Berfasa</span><span class="dot">◆</span>
-      <span>Menghormati Mandat Agensi</span><span class="dot">◆</span>
-    </div>
+    <div class="marquee-track"></div>
   </div>
 
-  <!-- Initiatives Grid -->
   <section class="section initiatives" id="initiatives">
     <div class="initiatives-bg"></div>
     <div class="container">
       <div class="section-header">
-        <span class="section-label">Portfolio Digital</span>
-        <h2>Inisiatif Use Case</h2>
-        <p>Lima platform digital yang direka untuk memudahkan urusan rakyat dan menyelaraskan perkhidmatan kerajaan.</p>
+        <span class="section-label" data-i18n="initiatives.label">Portfolio Digital</span>
+        <h2 data-i18n="initiatives.title">Inisiatif Use Case</h2>
+        <p data-i18n="initiatives.desc">Lima platform digital yang direka untuk memudahkan urusan rakyat dan menyelaraskan perkhidmatan kerajaan.</p>
       </div>
       <div class="initiative-grid" id="initiativeGrid"></div>
     </div>
   </section>
 
-  <!-- Detail View -->
   <section class="section detail-section hidden" id="detailSection">
     <div class="container" id="detailContent"></div>
   </section>
 
-  <!-- Framework -->
   <section class="section framework" id="framework">
+    <div class="framework-mesh" aria-hidden="true"></div>
+    <div class="framework-dots" aria-hidden="true"></div>
     <div class="container">
       <div class="section-header light">
-        <span class="section-label">Kerangka Pelaksanaan</span>
-        <h2>Prinsip Pelaksanaan Bersama</h2>
-        <p>Enam prinsip teras yang memacu setiap inisiatif GovTech Malaysia.</p>
+        <span class="section-label" data-i18n="framework.label">Kerangka Pelaksanaan</span>
+        <h2 data-i18n="framework.title">Prinsip Pelaksanaan Bersama</h2>
+        <p data-i18n="framework.desc">Enam prinsip teras yang memacu setiap inisiatif GovTech Malaysia.</p>
       </div>
-      <div class="framework-grid">
-        <div class="framework-item">
-          <span class="framework-num">01</span>
-          <h4>Berpaksikan Rakyat</h4>
-          <p>Reka bentuk perkhidmatan mengutamakan pengalaman dan keperluan pengguna akhir.</p>
+      <div class="framework-rail" id="frameworkRail" aria-hidden="true"></div>
+      <div class="framework-grid" id="frameworkGrid"></div>
+    </div>
+  </section>
+
+  <section class="section stakeholder-benefits" id="business">
+    <div class="info-bg" aria-hidden="true"></div>
+    <div class="info-grid-pattern" aria-hidden="true"></div>
+    <div class="container">
+      <div class="info-header section-header">
+        <span class="section-label" data-i18n="business.label">Nilai Bersama</span>
+        <h2 data-i18n="business.title">Manfaat Rakyat, Kerajaan &amp; Bisnes</h2>
+        <p data-i18n="business.desc">Tiga pihak berkepentingan utama mendapat manfaat daripada ekosistem digital GovTech Malaysia — rakyat lebih mudah, kerajaan lebih selaras, perniagaan lebih berintegrasi.</p>
+      </div>
+
+      <div class="info-hub" id="stakeholderHub">
+        <div class="info-hub-top">
+          <div class="info-hub-center">
+            <span class="info-hub-center-ring" aria-hidden="true"></span>
+            <span class="info-hub-center-icon">🏛️</span>
+            <strong data-i18n="business.hub.center">Platform GovTech</strong>
+            <span data-i18n="business.hub.sub">Penghubung Nilai Bersama</span>
+          </div>
+          <div class="info-hub-connector" aria-hidden="true">
+            <span class="info-hub-connector-line"></span>
+            <span class="info-hub-connector-dot info-hub-connector-dot--a"></span>
+            <span class="info-hub-connector-dot info-hub-connector-dot--b"></span>
+            <span class="info-hub-connector-dot info-hub-connector-dot--c"></span>
+          </div>
         </div>
-        <div class="framework-item">
-          <span class="framework-num">02</span>
-          <h4>Prinsip Once-Only</h4>
-          <p>Rakyat hanya perlu memberi maklumat sekali; agensi berkongsi data secara terkawal.</p>
+        <div class="info-hub-nodes" id="stakeholderOverview"></div>
+      </div>
+
+      <div class="info-matrix-section init-benefits">
+        <div class="init-benefits-glow" aria-hidden="true"></div>
+        <div class="init-benefits-grid" aria-hidden="true"></div>
+        <div class="info-matrix-head">
+          <h3 data-i18n="business.cases.title">Manfaat Mengikut Inisiatif</h3>
+          <p data-i18n="business.cases.sub">Setiap use case memberi nilai berbeza kepada rakyat, kerajaan dan sektor perniagaan.</p>
         </div>
-        <div class="framework-item">
-          <span class="framework-num">03</span>
-          <h4>Menghormati Mandat Agensi</h4>
-          <p>Platform memudahkan proses; keputusan rasmi kekal di tangan agensi berwibawa.</p>
+        <div class="init-legend" aria-hidden="true">
+          <span class="init-legend-chip init-legend-chip--rakyat"><span class="init-legend-dot"></span><span data-i18n="stakeholder.rakyat">Rakyat</span></span>
+          <span class="init-legend-chip init-legend-chip--kerajaan"><span class="init-legend-dot"></span><span data-i18n="stakeholder.kerajaan">Kerajaan</span></span>
+          <span class="init-legend-chip init-legend-chip--business"><span class="init-legend-dot"></span><span data-i18n="stakeholder.business">Bisnes</span></span>
         </div>
-        <div class="framework-item">
-          <span class="framework-num">04</span>
-          <h4>Perkongsian Data Terkawal</h4>
-          <p>Integrasi data mengikut polisi keselamatan, privasi dan tadbir urus yang ditetapkan.</p>
-        </div>
-        <div class="framework-item">
-          <span class="framework-num">05</span>
-          <h4>Berpandukan Data</h4>
-          <p>Keputusan dan analitik berasaskan data rasmi daripada sumber yang sah.</p>
-        </div>
-        <div class="framework-item">
-          <span class="framework-num">06</span>
-          <h4>Pelaksanaan Berfasa</h4>
-          <p>Pendekatan berperingkat mengikut kesiapsiagaan agensi dan keutamaan pelaksanaan.</p>
-        </div>
+        <div class="init-benefits-nav" id="initBenefitsNav" role="tablist"></div>
+        <div class="init-benefits-stage" id="stakeholderMatrix"></div>
+        <div class="init-benefits-dots" id="initBenefitsDots" role="group" aria-label="Initiatives"></div>
       </div>
     </div>
   </section>
 
-  <!-- Agencies Overview -->
   <section class="section agencies-overview" id="agencies">
     <div class="container">
       <div class="section-header">
-        <h2>Ekosistem Agensi</h2>
-        <p>Setiap inisiatif melibatkan agensi teras dan agensi sokongan untuk pelaksanaan berjaya.</p>
+        <h2 data-i18n="agencies.title">Ekosistem Agensi</h2>
+        <p data-i18n="agencies.desc">Setiap inisiatif melibatkan agensi teras dan agensi sokongan untuk pelaksanaan berjaya.</p>
       </div>
       <div class="agencies-tabs" id="agenciesTabs"></div>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-principle">
         <span class="shield-icon">&#9733;</span>
         <div>
-          <strong>Prinsip Utama</strong>
-          <p>Setiap platform GovTech memudahkan akses maklumat dan proses perkhidmatan. Keputusan rasmi, rekod sah dan mandat operasi kekal di tangan agensi berwibawa masing-masing.</p>
+          <strong data-i18n="footer.principle.title">Prinsip Utama</strong>
+          <p data-i18n="footer.principle.text">Setiap platform GovTech memudahkan akses maklumat dan proses perkhidmatan. Keputusan rasmi, rekod sah dan mandat operasi kekal di tangan agensi berwibawa masing-masing.</p>
         </div>
       </div>
       <div class="footer-bottom">
-        <p>&copy; 2026 Use Case GovTech Malaysia. Portal rujukan inisiatif digital kerajaan.</p>
+        <p data-i18n="footer.copy">&copy; 2026 Use Case GovTech Malaysia. Portal rujukan inisiatif digital kerajaan.</p>
       </div>
     </div>
   </footer>
 
-  <script src="js/data.js"></script>
-  <script src="js/app.js"></script>
+  <script defer src="js/data.js"></script>
+  <script defer src="js/locale-en.js"></script>
+  <script defer src="js/agency-display.js"></script>
+  <script defer src="js/i18n.js"></script>
+  <script defer src="js/app.js"></script>
 </body>
 </html>
