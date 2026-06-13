@@ -1,4 +1,4 @@
-const CACHE_NAME = 'govtech-usecase-v4';
+const CACHE_NAME = 'govtech-usecase-v5';
 
 const PRECACHE = [
   './',

@@ -522,7 +522,7 @@
     registerServiceWorker();
   }
 
-  const APP_CACHE_VERSION = '4';
+  const APP_CACHE_VERSION = '5';
 
   async function migrateAppCache() {
     const storageKey = 'govtech-cache-version';

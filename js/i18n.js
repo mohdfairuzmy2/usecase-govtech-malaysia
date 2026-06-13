@@ -12,24 +12,25 @@ const I18N = {
       'nav.explore': 'Terokai Portal',
       'nav.menu': 'Menu',
       'lang.label': 'Pilih bahasa',
-      'hero.badge': 'Portal Use Case Digital Kerajaan',
-      'hero.desc': 'Lima inisiatif digital berpaksikan rakyat untuk perkhidmatan kerajaan yang lebih bersepadu, proaktif dan cekap. Setiap use case memudahkan akses maklumat sambil mengekalkan mandat agensi rasmi.',
-      'hero.stat1': 'Inisiatif Utama',
+      'hero.badge': 'Ringkasan Portfolio Digital Kerajaan',
+      'hero.desc': 'Pengalaman rakyat yang disokong data rasmi, integrasi terkawal dan tindakan lebih pantas. Lima prototaip digital membentuk lapisan pengalaman yang memudahkan rakyat mencari maklumat, memohon, menyemak status, menerima notifikasi dan mengambil tindakan susulan.',
+      'hero.stat1': 'Prototaip Digital',
       'hero.stat2': 'Agensi Terlibat',
-      'hero.stat3': 'Aliran Perkhidmatan',
+      'hero.stat3': 'Aliran Nilai',
       'hero.cta1': 'Terokai Inisiatif',
       'hero.cta2': 'Lihat Kerangka',
       'marquee.1': 'Berpaksikan Rakyat',
-      'marquee.2': 'Prinsip Once-Only',
-      'marquee.3': 'Perkongsian Data Terkawal',
-      'marquee.4': 'Pelaksanaan Berfasa',
-      'marquee.5': 'Menghormati Mandat Agensi',
-      'initiatives.label': 'Portfolio Digital',
-      'initiatives.title': 'Inisiatif Use Case',
-      'initiatives.desc': 'Lima platform digital yang direka untuk memudahkan urusan rakyat dan menyelaraskan perkhidmatan kerajaan.',
-      'framework.label': 'Kerangka Pelaksanaan',
+      'marquee.2': 'Data Rasmi',
+      'marquee.3': 'Mandat Agensi Kekal',
+      'marquee.4': 'Once-Only Principle',
+      'marquee.5': 'Pelaksanaan Berfasa',
+      'initiatives.label': 'Naratif Bersama',
+      'initiatives.title': 'Inisiatif Digital Bersepadu',
+      'initiatives.desc': 'Lima prototaip ini membentuk lapisan pengalaman digital yang memudahkan rakyat mencari maklumat, memohon, menyemak status, menerima notifikasi dan mengambil tindakan susulan tanpa mengubah kuasa keputusan agensi.',
+      'framework.label': 'Kerangka Portfolio',
       'framework.title': 'Prinsip Pelaksanaan Bersama',
-      'framework.desc': 'Enam prinsip teras yang memacu setiap inisiatif GovTech Malaysia.',
+      'framework.desc': 'Lima prinsip teras pelaksanaan bersama merentas keseluruhan portfolio inisiatif digital.',
+      'framework.valueStream.title': 'Aliran Nilai Merentas Inisiatif',
       'business.label': 'Nilai Bersama',
       'business.title': 'Manfaat Rakyat, Kerajaan & Bisnes',
       'business.desc': 'Tiga pihak berkepentingan utama mendapat manfaat daripada ekosistem digital GovTech Malaysia — rakyat lebih mudah, kerajaan lebih selaras, perniagaan lebih berintegrasi.',
@@ -46,8 +47,8 @@ const I18N = {
       'stakeholder.business': 'Bisnes',
       'agencies.title': 'Ekosistem Agensi',
       'agencies.desc': 'Setiap inisiatif melibatkan agensi teras dan agensi sokongan untuk pelaksanaan berjaya.',
-      'footer.principle.title': 'Prinsip Utama',
-      'footer.principle.text': 'Setiap platform GovTech memudahkan akses maklumat dan proses perkhidmatan. Keputusan rasmi, rekod sah dan mandat operasi kekal di tangan agensi berwibawa masing-masing.',
+      'footer.principle.title': 'Prinsip Utama Portfolio',
+      'footer.principle.text': 'Semua inisiatif bertindak sebagai lapisan pengalaman, integrasi, notifikasi dan analitik untuk memudahkan rakyat; keputusan rasmi, pemilikan data serta operasi kekal di bawah agensi berautoriti.',
       'footer.copy': '© 2026 Use Case GovTech Malaysia. Portal rujukan inisiatif digital kerajaan.',
       'card.flows': 'Aliran',
       'card.agencies': 'Agensi',
@@ -62,7 +63,7 @@ const I18N = {
       'detail.stat.principles': 'Prinsip Pelaksanaan',
       'detail.what': 'Apakah {name}?',
       'detail.strategic': 'Nilai Strategik',
-      'detail.strategic.sub': 'Empat pilar nilai untuk pelbagai pihak berkepentingan',
+      'detail.strategic.sub': 'Fokus, ekosistem rujukan dan nilai strategik inisiatif',
       'detail.flow': 'Aliran Perkhidmatan',
       'detail.principles': 'Prinsip Pelaksanaan',
       'detail.preview': 'Sneak Preview Prototaip',
@@ -88,24 +89,25 @@ const I18N = {
       'nav.explore': 'Explore Portal',
       'nav.menu': 'Menu',
       'lang.label': 'Choose language',
-      'hero.badge': 'Government Digital Use Case Portal',
-      'hero.desc': 'Five citizen-centric digital initiatives for more integrated, proactive and efficient government services. Each use case simplifies access to information while preserving official agency mandates.',
-      'hero.stat1': 'Key Initiatives',
+      'hero.badge': 'Integrated Digital Portfolio Summary',
+      'hero.desc': 'A citizen experience supported by official data, controlled integration and faster action. Five digital prototypes form an experience layer that helps citizens find information, apply, check status, receive notifications and take follow-up actions.',
+      'hero.stat1': 'Digital Prototypes',
       'hero.stat2': 'Agencies Involved',
-      'hero.stat3': 'Service Flows',
+      'hero.stat3': 'Value Streams',
       'hero.cta1': 'Explore Initiatives',
       'hero.cta2': 'View Framework',
       'marquee.1': 'Citizen-Centric',
-      'marquee.2': 'Once-Only Principle',
-      'marquee.3': 'Controlled Data Sharing',
-      'marquee.4': 'Phased Implementation',
-      'marquee.5': 'Respecting Agency Mandates',
-      'initiatives.label': 'Digital Portfolio',
-      'initiatives.title': 'Use Case Initiatives',
-      'initiatives.desc': 'Five digital platforms designed to simplify citizen services and align government delivery.',
-      'framework.label': 'Implementation Framework',
+      'marquee.2': 'Official Data',
+      'marquee.3': 'Agency Mandate Preserved',
+      'marquee.4': 'Once-Only Principle',
+      'marquee.5': 'Phased Implementation',
+      'initiatives.label': 'Shared Narrative',
+      'initiatives.title': 'Integrated Digital Initiatives',
+      'initiatives.desc': 'These five prototypes form a digital experience layer that helps citizens find information, apply, check status, receive notifications and take follow-up actions without changing agency decision authority.',
+      'framework.label': 'Portfolio Framework',
       'framework.title': 'Shared Implementation Principles',
-      'framework.desc': 'Six core principles driving every GovTech Malaysia initiative.',
+      'framework.desc': 'Five core shared implementation principles across the entire digital initiative portfolio.',
+      'framework.valueStream.title': 'Value Stream Across Initiatives',
       'business.label': 'Shared Value',
       'business.title': 'Benefits for Citizens, Government & Business',
       'business.desc': 'Three key stakeholders benefit from the GovTech Malaysia digital ecosystem — easier for citizens, better aligned for government, more integrated for business.',
@@ -122,8 +124,8 @@ const I18N = {
       'stakeholder.business': 'Business',
       'agencies.title': 'Agency Ecosystem',
       'agencies.desc': 'Each initiative involves core and supporting agencies for successful delivery.',
-      'footer.principle.title': 'Main Principle',
-      'footer.principle.text': 'Every GovTech platform simplifies access to information and service processes. Official decisions, valid records and operational mandates remain with the respective authoritative agencies.',
+      'footer.principle.title': 'Main Portfolio Principle',
+      'footer.principle.text': 'All initiatives act as a layer of experience, integration, notification and analytics to simplify things for citizens; official decisions, data ownership and operations remain under the authoritative agency.',
       'footer.copy': '© 2026 Use Case GovTech Malaysia. Government digital initiative reference portal.',
       'card.flows': 'Flows',
       'card.agencies': 'Agencies',
@@ -138,7 +140,7 @@ const I18N = {
       'detail.stat.principles': 'Implementation Principles',
       'detail.what': 'What is {name}?',
       'detail.strategic': 'Strategic Value',
-      'detail.strategic.sub': 'Four value pillars for key stakeholders',
+      'detail.strategic.sub': 'Focus, reference ecosystem and strategic value of the initiative',
       'detail.flow': 'Service Flow',
       'detail.principles': 'Implementation Principles',
       'detail.preview': 'Prototype Sneak Preview',
@@ -159,14 +161,13 @@ const I18N = {
 
   frameworkIcons: [
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>',
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>',
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>',
-    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 6-6"/></svg>',
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>',
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>',
     '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg>'
   ],
 
-  frameworkAccents: ['#38bdf8', '#22d3ee', '#2dd4bf', '#60a5fa', '#06b6d4', '#0ea5e9'],
+  frameworkAccents: ['#38bdf8', '#22d3ee', '#2dd4bf', '#60a5fa', '#06b6d4'],
 
   stakeholderCheckIcon: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>',
 
@@ -186,8 +187,8 @@ const I18N = {
     ms: [
       {
         key: 'rakyat',
-        desc: 'Pengalaman digital yang lebih mudah, proaktif dan berpaksikan keperluan pengguna.',
-        points: ['Kurang isi data berulang (once-only)', 'Maklumat proaktif tepat pada masanya', 'Urusan merentasi agensi dalam satu platform']
+        desc: 'Lapisan pengalaman digital yang lebih mudah, proaktif dan berpaksikan keperluan rakyat.',
+        points: ['Kurang isi berulang dan kurang kekeliruan saluran', 'Status, rujukan dan maklumat penting lebih mudah difahami', 'Analitik membantu melihat jurang perkhidmatan dan impak']
       },
       {
         key: 'kerajaan',
@@ -223,40 +224,40 @@ const I18N = {
     ms: [
       {
         id: 'myanak',
-        rakyat: ['Urusan kelahiran anak dalam satu platform', 'Kurang isi data berulang merentasi JPN, KKM, LHDN'],
-        kerajaan: ['Penyelarasan status urusan merentasi agensi', 'Visibiliti proses whole-of-government'],
+        rakyat: ['Permohonan, status MyKid, imunisasi dan bantuan dalam satu pengalaman', 'Kurang isi berulang merentasi KKM, JPN, PADU/LHDN/JKM'],
+        kerajaan: ['Integrasi data rasmi urusan kelahiran anak', 'Visibiliti jurang perkhidmatan dan impak pelaksanaan'],
         business: ['Integrasi perkhidmatan kewangan keluarga (KWSP, TH, PTPTN)', 'Onboarding digital ibu bapa melalui MyGOV']
       },
       {
         id: 'mymobility',
-        rakyat: ['Perjalanan awam lebih yakin — laluan, jadual, amaran', 'Kurang tunggu dan keliru semasa perjalanan'],
-        kerajaan: ['Data mobiliti terpusat untuk perancangan dasar', 'Analitik agregat tanpa ganggu mandat operator'],
-        business: ['Saluran bayaran tambang (PayNet, e-wallet, bank)', 'Penyertaan operator dengan data terbuka']
+        rakyat: ['Laluan, jadual, gangguan dan tambang dalam satu platform', 'Pilihan perjalanan awam lebih yakin'],
+        kerajaan: ['Integrasi open data dan agensi mobiliti', 'Analitik agregat tanpa ganggu mandat operator'],
+        business: ['Penyertaan operator melalui open data', 'Saluran bayaran tambang (PayNet, e-wallet)']
       },
       {
         id: 'mynotifikasi',
-        rakyat: ['Maklumat kerajaan proaktif dan peribadi', 'Pelbagai saluran — app, SMS, e-mel, WhatsApp'],
-        kerajaan: ['Komunikasi bersepadu, kurang silo agensi', 'Analitik respons dan penghantaran'],
-        business: ['Rakan penghantaran multi-saluran', 'GLC dan PBT capai audiens sasaran']
+        rakyat: ['Maklumat penting, peringatan dan temu janji proaktif', 'Tindakan susulan melalui saluran pilihan (app, SMS, e-mel, WhatsApp)'],
+        kerajaan: ['Notifikasi bersepadu merentasi agensi sumber', 'Analitik penghantaran, respons dan impak'],
+        business: ['Rakan penghantaran multi-saluran', 'MyDigital ID / MyGov sebagai saluran rasmi']
       },
       {
         id: 'mycommunity',
-        rakyat: ['Akses pantas bantuan, sukarelawan dan program', 'Carian NGO dan program komuniti disahkan'],
-        kerajaan: ['Pemetaan keperluan komuniti dan jurang bantuan', 'Laporan impak sosial untuk dasar'],
-        business: ['Padanan CSR, sukarelawan dan sumbangan korporat', 'Pelaporan impak untuk tadbir urus ESG']
+        rakyat: ['Padanan bantuan, sukarelawan dan program komuniti', 'Pengumuman tempatan dan impak sosial lebih telus'],
+        kerajaan: ['Kolaborasi ROS/JKM, NGO dan GLC/CSR', 'Pelaporan impak sosial untuk dasar'],
+        business: ['Padanan CSR, sukarelawan dan sumbangan korporat', 'Data berkaitan untuk tadbir urus ESG']
       },
       {
         id: 'smartagro',
-        rakyat: ['Petani dapat cuaca, harga pasaran dan cadangan tindakan', 'Keputusan ladang lebih tepat berpandukan data'],
-        kerajaan: ['Pemantauan sektor pertanian dan keselamatan makanan', 'Intervensi bersasar berdasarkan data lapangan'],
+        rakyat: ['Profil petani, cuaca, harga pasaran dan cadangan tindakan', 'Keputusan ladang lebih tepat berpandukan data lapangan'],
+        kerajaan: ['Integrasi agensi teknikal, data lapangan dan pasaran', 'Intervensi bersasar dan pelaporan impak sektor'],
         business: ['Ekosistem agri-tech, sensor IoT dan rakan teknologi', 'Pasaran telus — harga, permintaan dan penawaran']
       }
     ],
     en: [
       {
         id: 'myanak',
-        rakyat: ['Childbirth-related services in one platform', 'Less repeated data entry across JPN, MOH, LHDN'],
-        kerajaan: ['Cross-agency status coordination', 'Whole-of-government process visibility'],
+        rakyat: ['Applications, MyKid status, immunisation and aid in one experience', 'Less repetitive entry across MOH, NRD, PADU/LHDN/JKM'],
+        kerajaan: ['Integration of official birth-related agency data', 'Visibility of service gaps and implementation impact'],
         business: ['Family financial services integration (EPF, Tabung Haji, PTPTN)', 'Digital parent onboarding via MyGOV']
       },
       {
@@ -288,20 +289,37 @@ const I18N = {
 
   framework: {
     ms: [
-      { title: 'Berpaksikan Rakyat', desc: 'Reka bentuk perkhidmatan mengutamakan pengalaman dan keperluan pengguna akhir.' },
-      { title: 'Prinsip Once-Only', desc: 'Rakyat hanya perlu memberi maklumat sekali; agensi berkongsi data secara terkawal.' },
-      { title: 'Menghormati Mandat Agensi', desc: 'Platform memudahkan proses; keputusan rasmi kekal di tangan agensi berwibawa.' },
-      { title: 'Perkongsian Data Terkawal', desc: 'Integrasi data mengikut polisi keselamatan, privasi dan tadbir urus yang ditetapkan.' },
-      { title: 'Berpandukan Data', desc: 'Keputusan dan analitik berasaskan data rasmi daripada sumber yang sah.' },
-      { title: 'Pelaksanaan Berfasa', desc: 'Pendekatan berperingkat mengikut kesiapsiagaan agensi dan keutamaan pelaksanaan.' }
+      { title: 'Berpaksikan Rakyat', desc: 'Reka bentuk berpaksikan rakyat dan mudah difahami.' },
+      { title: 'Data Rasmi & Perkongsian Terkawal', desc: 'Integrasi berasaskan data rasmi dengan perkongsian yang terkawal.' },
+      { title: 'Menghormati Mandat Agensi', desc: 'Tidak mengambil alih mandat agensi atau operator.' },
+      { title: 'Notifikasi & Tindakan Proaktif', desc: 'Maklumat penting, peringatan dan tindakan susulan secara proaktif.' },
+      { title: 'Pelaksanaan Berfasa', desc: 'Pendekatan berperingkat dengan maklum balas berterusan.' }
     ],
     en: [
-      { title: 'Citizen-Centric', desc: 'Service design prioritises end-user experience and needs.' },
-      { title: 'Once-Only Principle', desc: 'Citizens provide information once; agencies share data in a controlled manner.' },
-      { title: 'Respecting Agency Mandates', desc: 'Platforms simplify processes; official decisions remain with authoritative agencies.' },
-      { title: 'Controlled Data Sharing', desc: 'Data integration follows established security, privacy and governance policies.' },
-      { title: 'Data-Driven', desc: 'Decisions and analytics are based on official data from authoritative sources.' },
-      { title: 'Phased Implementation', desc: 'A staged approach based on agency readiness and implementation priorities.' }
+      { title: 'Citizen-Centric', desc: 'Design that is citizen-centric and easy to understand.' },
+      { title: 'Official Data & Controlled Sharing', desc: 'Integration based on official data with controlled sharing.' },
+      { title: 'Respecting Agency Mandates', desc: 'Does not take over agency or operator mandates.' },
+      { title: 'Proactive Notifications & Actions', desc: 'Important information, reminders and follow-up actions proactively.' },
+      { title: 'Phased Implementation', desc: 'A staged approach with continuous feedback.' }
+    ]
+  },
+
+  valueStream: {
+    ms: [
+      { title: 'Keperluan rakyat', tag: 'Saluran digital' },
+      { title: 'Profil & identiti', tag: 'Once-only principle' },
+      { title: 'Data rasmi agensi', tag: 'Intervensi berfasa' },
+      { title: 'Analitik & padanan', tag: 'Privasi & keselamatan' },
+      { title: 'Notifikasi & tindakan', tag: '' },
+      { title: 'Pelaporan impak', tag: '' }
+    ],
+    en: [
+      { title: 'Citizen needs', tag: 'Digital channel' },
+      { title: 'Profile & identity', tag: 'Once-only principle' },
+      { title: 'Official agency data', tag: 'Phased intervention' },
+      { title: 'Analytics & matching', tag: 'Privacy & security' },
+      { title: 'Notification & action', tag: '' },
+      { title: 'Impact reporting', tag: '' }
     ]
   },
 
@@ -420,6 +438,18 @@ const I18N = {
   },
 
   applyStaticSections({ lazyBenefits = false } = {}) {
+    const valueStreamEl = document.getElementById('valueStream');
+    if (valueStreamEl) {
+      const steps = this.valueStream[this.lang];
+      valueStreamEl.innerHTML = steps.map((item, i) => `
+        <article class="value-stream-step" style="--vs-i:${i}">
+          <span class="value-stream-num">${String(i + 1).padStart(2, '0')}</span>
+          <h4>${item.title}</h4>
+          ${item.tag ? `<span class="value-stream-tag">${item.tag}</span>` : ''}
+        </article>
+      `).join('');
+    }
+
     const frameworkRail = document.getElementById('frameworkRail');
     const frameworkGrid = document.getElementById('frameworkGrid');
     if (frameworkGrid) {

@@ -1675,10 +1675,80 @@ body.lightbox-open { overflow: hidden; }
   color: rgba(255, 255, 255, 0.45);
 }
 
+.value-stream-wrap {
+  margin-bottom: 44px;
+}
+
+.value-stream-title {
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  text-align: center;
+  margin-bottom: 22px;
+  letter-spacing: -0.01em;
+}
+
+.value-stream-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.value-stream-step {
+  position: relative;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 16px 12px 14px;
+  text-align: center;
+  animation: frameworkFadeUp 0.65s ease backwards;
+  animation-delay: calc(var(--vs-i, 0) * 0.08s);
+}
+
+.value-stream-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: rgba(56, 189, 248, 0.18);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #7dd3fc;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.value-stream-step h4 {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 10px 0 8px;
+  line-height: 1.35;
+}
+
+.value-stream-tag {
+  display: inline-block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #bae6fd;
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  line-height: 1.3;
+}
+
 .framework-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 22px;
+}
+
+@media (min-width: 1100px) {
+  .framework-grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
 }
 
 @keyframes frameworkFadeUp {
@@ -3189,6 +3259,19 @@ body.lightbox-open { overflow: hidden; }
   .flow-step { flex: 1 1 100%; }
 
   .framework-rail { display: none; }
+
+  .value-stream-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .value-stream-step {
+    padding: 14px 10px 12px;
+  }
+
+  .value-stream-step h4 {
+    font-size: 0.8rem;
+  }
 
   .framework-grid {
     grid-template-columns: 1fr;
