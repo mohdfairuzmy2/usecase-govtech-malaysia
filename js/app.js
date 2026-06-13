@@ -522,6 +522,27 @@
     registerServiceWorker();
   }
 
+  const APP_CACHE_VERSION = '4';
+
+  async function migrateAppCache() {
+    const storageKey = 'govtech-cache-version';
+    if (localStorage.getItem(storageKey) === APP_CACHE_VERSION) return false;
+
+    localStorage.setItem(storageKey, APP_CACHE_VERSION);
+
+    if ('caches' in window) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map(name => caches.delete(name)));
+    }
+
+    if ('serviceWorker' in navigator) {
+      const registrations = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(registrations.map(reg => reg.unregister()));
+    }
+
+    return true;
+  }
+
   function registerServiceWorker() {
     if (!('serviceWorker' in navigator)) return;
     if (location.protocol !== 'https:' && location.hostname !== 'localhost') return;
@@ -534,23 +555,30 @@
     });
 
     window.addEventListener('load', () => {
-      navigator.serviceWorker.register('./sw.js').then(reg => {
-        reg.update();
-
-        if (reg.waiting) {
-          reg.waiting.postMessage('SKIP_WAITING');
+      migrateAppCache().then(migrated => {
+        if (migrated) {
+          window.location.reload();
+          return;
         }
 
-        reg.addEventListener('updatefound', () => {
-          const worker = reg.installing;
-          if (!worker) return;
-          worker.addEventListener('statechange', () => {
-            if (worker.state === 'installed' && navigator.serviceWorker.controller) {
-              worker.postMessage('SKIP_WAITING');
-            }
+        navigator.serviceWorker.register('./sw.js').then(reg => {
+          reg.update();
+
+          if (reg.waiting) {
+            reg.waiting.postMessage('SKIP_WAITING');
+          }
+
+          reg.addEventListener('updatefound', () => {
+            const worker = reg.installing;
+            if (!worker) return;
+            worker.addEventListener('statechange', () => {
+              if (worker.state === 'installed' && navigator.serviceWorker.controller) {
+                worker.postMessage('SKIP_WAITING');
+              }
+            });
           });
-        });
-      }).catch(() => {});
+        }).catch(() => {});
+      });
     });
   }
 
